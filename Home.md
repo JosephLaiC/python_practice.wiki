@@ -1,1 +1,1 @@
-# ### ## # ## Practice of make  a wiki for python practice !!
+## Practice of make  a wiki for python practice !!
